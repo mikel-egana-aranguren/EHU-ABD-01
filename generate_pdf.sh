@@ -1,1 +1,0 @@
-/home/bgpegarm/EHU-LSI/Docencia/Utils/ShowerTemplate/generate_pdf.sh
